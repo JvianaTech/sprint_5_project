@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 
 #lendo os dados
-car_data = pd.read_csv(r'c:\Users\Cleyton\Desktop\sprint_5_project\vehicles.csv')
+car_data = pd.read_csv('vehicles.csv')
 
 #criando cabeçalho
 st.header('Análise de veículos')
